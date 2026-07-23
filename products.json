@@ -1,0 +1,68 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Preferred by Both Vegetarians and Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 3,
+    "productName": "Noodles",
+    "description": "Comes under Snacks",
+    "Stock": false
+  },
+  {
+    "productId": 4,
+    "productName": "Paneer Tikka",
+    "description": "Delicious cottage cheese snack",
+    "Stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Fried Rice",
+    "description": "Classic Chinese style rice",
+    "Stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Spring Rolls",
+    "description": "Crispy vegetable rolls",
+    "Stock": false
+  },
+  {
+    "productId": 7,
+    "productName": "Chicken Biryani",
+    "description": "Aromatic spicy rice dish",
+    "Stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "Samosa",
+    "description": "Popular Indian fried snack",
+    "Stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "Pasta",
+    "description": "Italian style white sauce pasta",
+    "Stock": false
+  },
+  {
+    "productId": 10,
+    "productName": "Cold Coffee",
+    "description": "Refreshing beverage",
+    "Stock": true
+  },
+  {
+    "productId": 11,
+    "productName": "Garlic Bread",
+    "description": "Cheesy garlic bread snack",
+    "Stock": true
+  }
+]
